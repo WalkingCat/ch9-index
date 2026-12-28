@@ -58,7 +58,7 @@
         <video:thumbnail_loc>http://video.ch9.ms/ch9/15eb/0ac80c53-6ad8-412d-86b0-9f25015515eb/MIX08UX09_220_ch9.jpg</video:thumbnail_loc>
         <video:title><![CDATA[The Story of the Ribbon]]></video:title>
         <video:description><![CDATA[Farewell, menus and toolbars! Come hear the behind-the-scenes story of how the 2007 Office Ribbon user interface was imagined, designed, and validated. See never-before-shown early prototypes, hear&amp;#8230;]]></video:description>
-        <video:content_loc>http://video.ch9.ms/ch9/15eb/0ac80c53-6ad8-412d-86b0-9f25015515eb/MIX08UX09_med_ch9.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX09.wmv</video:content_loc>
         <video:duration>5431</video:duration>
         <video:publication_date>2008-04-07T04:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -436,7 +436,7 @@
         <video:thumbnail_loc>https://sec.ch9.ms/ch9/bc10/2e0be235-54c9-42ac-9552-ea90879abc10/UX08_220.jpg</video:thumbnail_loc>
         <video:title><![CDATA[Beneath the Surface: The Natural Experience Vision]]></video:title>
         <video:description><![CDATA[Come hear how the Surface User Experience team is focusing on design and user experience as a key driver for creating more natural, intuitive and emotional products. Learn how Surface shifts the&amp;#8230;]]></video:description>
-        <video:content_loc>https://sec.ch9.ms/ch9/bc10/2e0be235-54c9-42ac-9552-ea90879abc10/UX08_high.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX08.wmv</video:content_loc>
         <video:duration>4678</video:duration>
         <video:publication_date>2008-04-07T04:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -515,7 +515,7 @@
         <video:thumbnail_loc>https://sec.ch9.ms/ch9/9eaa/bf00db2b-94df-496b-87d7-3bf1d1dd9eaa/T30_220.jpg</video:thumbnail_loc>
         <video:title><![CDATA[From Flash to Silverlight: A Rosetta Stone]]></video:title>
         <video:description><![CDATA[Come learn how Cynergy Systems has been translating skills in Flash/Flex development to Microsoft Silverlight 2 with an eye for great design. Learn how to create custom animation techniques, apply&amp;#8230;]]></video:description>
-        <video:content_loc>https://sec.ch9.ms/ch9/9eaa/bf00db2b-94df-496b-87d7-3bf1d1dd9eaa/T30_high.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T30.wmv</video:content_loc>
         <video:duration>4433</video:duration>
         <video:publication_date>2008-04-07T04:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -525,42 +525,91 @@
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T13.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Working with Data and Web Services in Microsoft Silverlight 2]]></video:title>
+        <video:description><![CDATA[Learn how easy it is to utilize POX, REST, RSS, ATOM, JSON, and SOAP in your Microsoft Silverlight mashup applications. Also learn how to easily access and display data with Silverlight using LINQ and]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T13.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/CT07</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/CT07.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Advanced Cross-Browser Layout with Internet Explorer 8]]></video:title>
+        <video:description><![CDATA[Learn the new layout and how to take advantage of new layout functionality in Microsoft Internet Explorer 8 to create cross-browser-compatible layout designs.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/CT07.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T06</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T06.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Everything You Need to Know about Diagnostics and Debugging on Microsoft Internet Information Services 7]]></video:title>
+        <video:description><![CDATA[Learn how to rapidly debug and fix the popular application frameworks (ASP.NET, classic ASP and PHP) on Microsoft Internet Information Services 7. This session covers the basics of health monitoring a]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T06.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BCT08</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BCT08.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Welcome to Internet Explorer 8]]></video:title>
+        <video:description><![CDATA[Come get an overview of the new features and capabilities of Microsoft Internet Explorer 8.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BCT08.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T28</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T28.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Microsoft Silverlight and Dynamic Languages]]></video:title>
+        <video:description><![CDATA[Learn how the Dynamic Language Runtime (DLR) works in Silverlight. Includes an introduction to Microsoft Silverlight for Python and Ruby programmers.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T28.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T01</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Creating a RESTful API with Windows Communication Foundation]]></video:title>
+        <video:description><![CDATA[Learn how MySpace used Windows Communication Foundation and .NET 3.5 to rapidly scale up a massive RESTful API infrastructure that process millions of requests a day.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T22</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T22.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Developing ASP.NET Applications Using the Model View Controller Pattern]]></video:title>
+        <video:description><![CDATA[Learn how to use the model-view-controller (MVC) pattern to take advantage of your favorite .NET Framework language for writing business logic in a way that is de-coupled from the views of the data.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T22.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T25</loc>
@@ -571,7 +620,7 @@
         <video:thumbnail_loc>https://sec.ch9.ms/ch9/81a9/fd23f6cc-0957-44a1-bc4f-3ba7d82581a9/T25_220.jpg</video:thumbnail_loc>
         <video:title><![CDATA[Effective User Interfaces in Windows Presentation Foundation and Microsoft Silverlight]]></video:title>
         <video:description><![CDATA[Come see how customizable user interfaces were created by extending XAML in a way that integrates various content formats into a single consistent UI. Learn how to build an effective UI, extend XAML,&amp;#8230;]]></video:description>
-        <video:content_loc>https://sec.ch9.ms/ch9/81a9/fd23f6cc-0957-44a1-bc4f-3ba7d82581a9/T25_high.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T25.wmv</video:content_loc>
         <video:duration>2871</video:duration>
         <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -581,12 +630,26 @@
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T02.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Windows Presentation Foundation Using Microsoft Visual Studio 2008]]></video:title>
+        <video:description><![CDATA[This session introduces many of the core features in Microsoft Visual Studio 2008 for the Windows Presentation Foundation (WPF) programming model, such as XAML, layout, controls, resources, styling, a]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T02.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T35</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T35.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Using an Internet Service Bus to Build Next Generation Applications and Services]]></video:title>
+        <video:description><![CDATA[Learn how using Microsoft's Internet Service Bus technologies including pub/sub, message transformation, and hosted workflow enables you to easily and quickly build complex applications and services t]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T35.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/KYN0801</loc>
@@ -597,7 +660,7 @@
         <video:thumbnail_loc>https://sec.ch9.ms/ch9/fb51/85b6cf6a-e39e-48b2-831a-89af535dfb51/Mix08Keynote_220.jpg</video:thumbnail_loc>
         <video:title><![CDATA[Keynote I]]></video:title>
         <video:description><![CDATA[From the Venetian Hotel in Las Vegas, Ray Ozzie, Chief Software Architect, will be joined by Corporate Vice President, Scott Guthrie and General Manager, Dean Hachamovitch to demonstrate the latest&amp;#8230;]]></video:description>
-        <video:content_loc>https://sec.ch9.ms/ch9/fb51/85b6cf6a-e39e-48b2-831a-89af535dfb51/Mix08Keynote_high.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/KYN0801.wmv</video:content_loc>
         <video:duration>8904</video:duration>
         <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -607,42 +670,91 @@
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/B01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[The Business of Microsoft Silverlight]]></video:title>
+        <video:description><![CDATA[This session discusses the business aspects of Microsoft Silverlight, including how to ramp up an agency to be ready for Silverlight and how to pitch Silverlight to your clients. Learn how to optimize]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/B01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BC01</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BC01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Nerd + Art: Ten Code Snippets to Empower Your Inner Artist]]></video:title>
+        <video:description><![CDATA[Learn how to increase what a designer can do with Windows Presentation Foundation and Microsoft Silverlight 2 using our designer's code "toolbox"-10 simple concepts that will give you an edge when mak]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BC01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/C05</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/C05.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Overview of Microsoft Ad Formats]]></video:title>
+        <video:description><![CDATA[Learn about all the innovation involving Microsoft ad products ranging from mobile devices and games to desktops and televisions.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/C05.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/UX02</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/UX02.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[From Long Tail to Fuzzy Tale: Why "Fuzzy" Is the New Clear]]></video:title>
+        <video:description><![CDATA[Come hear how interdisciplinary teams use the "Fuzzy Tail" to mix it up in the conceptual, design, and development process as generalists and specialists search for new ways to work together in order]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX02.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T19</loc>
       <lastmod>2015-10-14</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T19.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Accessing Windows Live Services via ATOM Publishing Protocol (APP)]]></video:title>
+        <video:description><![CDATA[Come learn how Microsoft is moving towards a unified approach for accessing online services based on AtomPub. We cover how all Windows Live services can be accessed using AtomPub as well as how integr]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T19.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T26</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T26.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Building Applications and Services with .NET Framework 3.5]]></video:title>
+        <video:description><![CDATA[Come see how the new Web-friendly features in .NET 3.5 Windows Communication Foundation extend the reach of your services to simple clients like Web browsers and RSS aggregators.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T26.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/UX03</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>https://f.ch9.ms/thumbnail/cad235f0-2382-4b66-bc23-fb2154b50ea7.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[The Back of the Napkin: Solving Design Problems (and Selling Your Solutions) with Pictures]]></video:title>
+        <video:description><![CDATA[Let's face it: describing user experience is hard... unless we use pictures. This session demonstrates step-by-step how anyone, regardless of artistic talent or training, can use simple pictures to de]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX03.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/UX06</loc>
@@ -653,7 +765,7 @@
         <video:thumbnail_loc>https://sec.ch9.ms/ch9/344e/8c0e4486-d211-4a14-a554-1d951932344e/UX06_220.jpg</video:thumbnail_loc>
         <video:title><![CDATA[Creating Better User Experiences: Information Architecture]]></video:title>
         <video:description><![CDATA[Come to this session and we&#39;ll analyze content, features, and data within your system, whether it&#39;s a Website, intranet, or Web application. Learn how to create a model of your content that&amp;#8230;]]></video:description>
-        <video:content_loc>https://sec.ch9.ms/ch9/344e/8c0e4486-d211-4a14-a554-1d951932344e/UX06_high.mp4</video:content_loc>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX06.wmv</video:content_loc>
         <video:duration>2053</video:duration>
         <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
       </video:video>
@@ -663,185 +775,402 @@
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL02.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Designing at the Speed of Light]]></video:title>
+        <video:description><![CDATA[Your customer needs a breakthrough design for their new business solution - yesterday. What are the secrets to delivering quality design quickly? Accurate project estimation and process can help but t]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL02.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL05</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL05.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Web 2.0 and Beyond: What Is the Business Reality?]]></video:title>
+        <video:description><![CDATA[While Web 2.0 and beyond sites, built on the family of technologies that encompass it, are undeniably cool, the question remains: How can one make money off it? Join us as well known Web 2.0 firms deb]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL05.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BT01</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BT01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Building AOL's High Performance, Enterprise Wide Mail Application With Silverlight 2]]></video:title>
+        <video:description><![CDATA[Come join the Rich Internet Application engineering team from AOL and see first-hand how AOL created a rich, scalable mail application using Microsoft Silverlight 2.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BT01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T11</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T11.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[What's New in Windows Presentation Foundation 3.5]]></video:title>
+        <video:description><![CDATA[Learn about the great new features in Windows Presentation Foundation 3.5. See examples that include Add-ins, data binding support for LINQ and ADO.NET, interactive 3D, streamlined application deploym]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T11.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BT07</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BT07.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Monetization 101]]></video:title>
+        <video:description><![CDATA[Come get an overview of Microsoft's complete advertising platform and hear how it is being built.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BT07.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T08</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T08.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Serving Applications with Silverlight Streaming by Windows Live]]></video:title>
+        <video:description><![CDATA[Learn how to use Silverlight Streaming by Windows Live to deploy and serve Microsoft Silverlight content and applications quickly and easily at scale.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T08.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL15</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL15.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Is Web 2.0 sustainable? What business models will work?]]></video:title>
+        <video:description><![CDATA[Web 2.0 applications are easy and cheap to build. Free services can attract lots of users, but how will they make money? Social networking applications are fun and "sticky" but do they have sustainabl]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL15.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T24</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T24.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Developing Data Driven Applications Using ASP.NET Dynamic Data Controls]]></video:title>
+        <video:description><![CDATA[Learn how to use ASP.NET dynamic data controls to easily create complex data driven ASP.NET applications.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T24.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T20</loc>
       <lastmod>2015-10-14</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T20.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Creating Rich, Dynamic User Interfaces with Silverlight 2]]></video:title>
+        <video:description><![CDATA[See how to use the Microsoft Silverlight 2 control model to efficiently design and develop custom controls, style existing controls, create control templates, and package your controls for re-use to d]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T20.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BT05</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BT05.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Introducing SQL Server Data Services]]></video:title>
+        <video:description><![CDATA[Come learn about our new cloud-based storage service and how it addresses a number of business scenarios. This session introduces the new Microsoft SQL Server Data Services, as well as outlines busine]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BT05.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/CT04</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/CT04.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[The Human Brain Relationship: Advanced and Adaptive User Interfaces]]></video:title>
+        <video:description><![CDATA[Come learn how Windows Presentation Foundation can be used to create a flexible and adaptive UI that matches our cognitive abilities. Learn how to create a UI that solves the "too hard for beginners,]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/CT04.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/C04</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/C04.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Microsoft Expression Web: From Comp, to CSS, to Code!]]></video:title>
+        <video:description><![CDATA[Explore key features of Microsoft Expression Web through real-world scenario-based exercises focused around building a great blog template. The topics cover PHP support, Photoshop comp import workflow]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/C04.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/C02</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/C02.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Using Microsoft Silverlight for Creating Rich Mobile User Experiences]]></video:title>
+        <video:description><![CDATA[Come learn how use Microsoft Silverlight for Mobile to build rich mobile experiences including best patterns and practices, fluid and intuitive navigation, smart content organization, small form facto]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/C02.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T15</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T15.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Internationalizing XAML Applications in Windows Presentation Foundation and Microsoft Silverlight]]></video:title>
+        <video:description><![CDATA[Learn how the designer/developer workflow can be used and managed in building applications that can be internationalized. This session is based on real-world experience in building Windows Presentatio]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T15.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/UX10</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/UX10.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Delivering International User Experience]]></video:title>
+        <video:description><![CDATA[Come learn how Microsoft is using user experience as a core strategy to design and deliver a new product and brand in a very competitive market. Come listen to the story of the Zune experience.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/UX10.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL09</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL09.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[I Wanna Go Mobile!]]></video:title>
+        <video:description><![CDATA[What is the next wave of mobile computing? Is the mobile browser enough? How will mobile phones complement PCs? This panel explores trends in mobile application development and explores the mobile pho]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL09.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T04</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T04.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Developing Cutting Edge Web Applications With Internet Explorer 8]]></video:title>
+        <video:description><![CDATA[Come learn about the new and updated development tools in Microsoft Internet Explorer 8 that help to build and debug HTML, CSS, and JavaScript. Also hear about the new AJAX features that help enable p]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T04.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/CT01</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/CT01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Building Rich Internet Applications Using Microsoft Silverlight 2, Part 1]]></video:title>
+        <video:description><![CDATA[Learn how to use Microsoft Visual Studio to create applications, how to create UI using XAML markup and code, how to build a custom control, how to retrieve data from a Web service, and how to manipul]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/CT01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BT03</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BT03.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Advanced Search Engine Optimization: Generating More Site Traffic from Search]]></video:title>
+        <video:description><![CDATA[Come learn how to use search to drive significantly more traffic to a site including the top ten best practices for designing and developing a site for search engine optimization (SEO).]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BT03.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/CT03</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/CT03.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Silverlight as a Gaming Platform]]></video:title>
+        <video:description><![CDATA[Come learn how Microsoft Silverlight was used to create Tunnel Trouble, an online game built using Silverlight 2. This session covers concepts of using Silverlight technologies and tools to build game]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/CT03.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T12</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T12.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Mobile Devices and Microsoft Silverlight: A Primer on the New Technology]]></video:title>
+        <video:description><![CDATA[Be one the first in the industry to get a sneak peek on what's lined up for Microsoft Silverlight on Devices. This session showcases some early Silverlight Mobile Applications and shares a roadmap and]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T12.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T07</loc>
       <lastmod>2015-10-14</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T07.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[RESTful Data Services with the ADO.NET Data Services Framework]]></video:title>
+        <video:description><![CDATA[Learn how to use ADO.NET Data Services Framework to easily create and consume REST data services on the web. This session will cover the main concepts of the ADO.NET Data Services Framework (aka Proje]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T07.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T32</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>https://f.ch9.ms/thumbnail/cad235f0-2382-4b66-bc23-fb2154b50ea7.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Using the Microsoft Sync Framework and FeedSync]]></video:title>
+        <video:description><![CDATA[Learn how to use the Microsoft Sync Framework to build sync-enabled applications to enable online and offline scenarios leveraging services across a broad variety of endpoints. Also find out how to ex]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T32.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T03</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T03.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Adding Instant Messaging to Any Site]]></video:title>
+        <video:description><![CDATA[Learn how your web site visitors can engage with Windows Live Messenger users by taking advantage of the Windows Live Messenger control and library. This session covers how to code with the Messenger]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T03.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BT04</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BT04.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Silverlight on a LAMP Site for Media: UVNTV.com]]></video:title>
+        <video:description><![CDATA[UVNTV.com is a LAMP site (Linux, Apache, MySQL, PHP) that is using Windows Media servers to recreate a TV experience on the web using Silverlight. They chose to use Silverlight becuase of the higher q]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BT04.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL01</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL01.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Making it Simple: Designer/Developer Workflow]]></video:title>
+        <video:description><![CDATA[How do you combine a designer's vision with the requirements of productive software? Left brain/Right brain workflow is a sophisticated problem that impacts us all but has no easy answers. Industry ex]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL01.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL14</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL14.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[What's the Secret Formula?]]></video:title>
+        <video:description><![CDATA[We've built airplanes that travel faster than sound, ships that resemble small towns, rockets that take people to the moon, and phones that you can carry everywhere you go. Why is it, then, that we ha]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL14.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/BCT05</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/BCT05.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Integrating Media in Silverlight Applications]]></video:title>
+        <video:description><![CDATA[Come learn how to incorporate media into Microsoft Silverlight applications including video playback capabilities and programmatic control of the media display. Also learn about the new content protec]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/BCT05.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T31</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>https://f.ch9.ms/thumbnail/cad235f0-2382-4b66-bc23-fb2154b50ea7.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Exploring Moonlight: Novell's Implementation of Silverlight on Linux]]></video:title>
+        <video:description><![CDATA[Come experience .NET on Linux. Learn how to develop and deploy Microsoft Silverlight and cross platform server applications using Moonlight.]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T31.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/PNL11</loc>
       <lastmod>2015-10-15</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/PNL11.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[How Design Impacts the Bottom Line]]></video:title>
+        <video:description><![CDATA[Is good design good business? Listen to these customers discuss how good design helped them: - Reach the market faster with lower development costs - Increase the revenues and retained earnings of the]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/PNL11.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
   <url>
       <loc>https://channel9.msdn.com/Events/MIX/MIX08/T10</loc>
       <lastmod>2015-10-14</lastmod>
       <changefreq>daily</changefreq>
       <priority>0.8</priority>
+      <video:video>
+        <video:thumbnail_loc>http://sessions.visitmix.com/images/MIX08/UI_Thumbnails/T10.jpg</video:thumbnail_loc>
+        <video:title><![CDATA[Lighting Up Your AJAX Applications with Silverlight]]></video:title>
+        <video:description><![CDATA[Come learn how to integrate Microsoft Silverlight with existing AJAX applications, including using Silverlight to add powerful new functionality like true background processing and local storage. Also]]></video:description>
+        <video:content_loc>https://sec.ch9.ms/mix/08/full/T10.wmv</video:content_loc>
+        <video:publication_date>2008-04-07T00:00:00.0000000+00:00</video:publication_date>
+      </video:video>
    </url>
 </urlset> 
